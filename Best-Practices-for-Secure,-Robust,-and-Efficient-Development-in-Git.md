@@ -1,5 +1,5 @@
 ## 1. Branching Strategy
-- Use a well-defined branching strategy like Git Flow or GitHub Flow to ensure the main branch remains stable and development happens in feature or development branches.
+- We use a well-defined branching strategy called Git Flow to ensure the main branch remains stable and development happens in the correct identified branches.
 
 ## 2. Commit Often, Push Regularly
 - Frequent commits help in tracking changes effectively, and regular pushes safeguard your work against local machine failures.
