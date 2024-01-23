@@ -41,6 +41,7 @@ This document outlines the requirements for setting up GitHub with Gitflow, ensu
 
 ### 3.1. Mandatory SonarQube Controls
 [#3 - Implement SonarQube Integration](../issues/3)
+
 [#4 - Enforce SonarQube Quality Gates](../issues/4)
 
 - SonarQube must be integrated into the GitHub repository's CI/CD pipeline.
